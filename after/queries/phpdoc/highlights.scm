@@ -82,6 +82,22 @@
    "$" @variable.parameter
   ) @variable.parameter)
 
+; Upstream captures whole (array_type) nodes as @type, so a multi-line array
+; shape also colors the leading " * " of every line it spans. Repaint the node
+; as doc text; the type nodes inside it still get @type from upstream. The first
+; child starts where the node does, so it needs @type again to win here.
+(array_type) @comment.documentation
+
+(array_type
+  .
+  [
+    (primitive_type)
+    (named_type)
+  ] @type)
+
+(array_type
+  "array" @type)
+
 ; Capture each non-description child separately: capturing the whole tag would
 ; make the nested description both @nospell and @spell.
 (tag
