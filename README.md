@@ -82,6 +82,7 @@
 | [blink.cmp](https://github.com/Saghen/blink.cmp)                                  | n/a    |
 | [copilot.vim](https://github.com/github/copilot.vim)                              | n/a    |
 | [diffview.nvim](https://github.com/sindrets/diffview.nvim)                        | n/a    |
+| [diffview-plus.nvim](https://github.com/dlyongemallo/diffview-plus.nvim)          | n/a    |
 | [fff.nvim](https://github.com/dmtrKovalenko/fff.nvim)                             | n/a    |
 | [fzf-lua](https://github.com/ibhagwan/fzf-lua)                                    | n/a    |
 | [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)                       | n/a    |

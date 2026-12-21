@@ -73,6 +73,7 @@ local function is_normal_buffer_uncached()
         "fugitive",
         "gitcommit",
         "DiffviewFiles",
+        "DiffviewConnector",
         "packer",
         "minifiles",
         "oil",

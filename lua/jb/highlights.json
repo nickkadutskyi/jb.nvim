@@ -796,6 +796,32 @@
     },
     "InclineNormalNC": "InclineNormal"
   },
+  "Plugin.dlyongemallo/diffview-plus.nvim": {
+    "DiffviewCommitLocalOnly": {
+      "fg": "Appearance|VCS|Labels|Local"
+    },
+    "DiffviewCommitMerged": "Appearance|ToolWindow|Item",
+    "DiffviewCommitRemoteRef": "Appearance|ToolWindow|Item",
+    "DiffviewCommitSelected": {
+      "bold": true
+    },
+    "DiffviewDiffAddInline": {
+      "bg": "DiffMerge|ChangedLines|Inserted.bg"
+    },
+    "DiffviewDiffDeleteInline": {
+      "bg": "DiffMerge|ChangedLines|Deleted.bg",
+      "strikethrough": true
+    },
+    "DiffviewDiffUnifiedAddInline": {
+      "bg": "DiffMerge|ChangedLines|Changed.bg"
+    },
+    "DiffviewDiffUnifiedDeleteInline": {
+      "bg": "DiffMerge|ChangedLines|Changed.bg"
+    },
+    "DiffviewFilePanelMarked": {
+      "fg": "Appearance|Window|CheckboxSelected.bg"
+    }
+  },
   "Plugin.dmtrKovalenko/fff.nvim": {
     "CustomFFFBlank": {
       "bg": "Appearance|Window|BackgroundEditArea.bg",

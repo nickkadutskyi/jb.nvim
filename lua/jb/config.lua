@@ -12,6 +12,7 @@ local M = {}
 ---| "Saghen/blink.cmp"
 ---| "SmiteshP/nvim-navic"
 ---| "b0o/incline.nvim"
+---| "dlyongemallo/diffview-plus.nvim"
 ---| "dmtrKovalenko/fff.nvim"
 ---| "folke/lazy.nvim"
 ---| "folke/snacks.nvim.explorer"
