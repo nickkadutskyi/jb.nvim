@@ -82,6 +82,11 @@
    "$" @variable.parameter
   ) @variable.parameter)
 
+; TODO: Remove the next three patterns once jb.nvim's supported versions of
+; nvim-treesitter include the PHPDoc array highlighting fix.
+; https://github.com/nvim-treesitter/nvim-treesitter/discussions/8726
+; https://github.com/nvim-treesitter/nvim-treesitter/pull/8762
+;
 ; Upstream captures whole (array_type) nodes as @type, so a multi-line array
 ; shape also colors the leading " * " of every line it spans. Repaint the node
 ; as doc text; the type nodes inside it still get @type from upstream. The first
