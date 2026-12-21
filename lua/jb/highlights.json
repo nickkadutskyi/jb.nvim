@@ -1837,6 +1837,7 @@
     "DiffviewStatusModified": "Custom|Legacy|VCS|FileStatusColors|Modified",
     "DiffviewStatusRenamed": "Custom|Legacy|VCS|FileStatusColors|Renamed",
     "DiffviewStatusTypeChange": "Custom|Legacy|VCS|FileStatusColors|Modified",
+    "DiffviewStatusTypeChanged": "Custom|Legacy|VCS|FileStatusColors|Modified",
     "DiffviewStatusUnknown": "Custom|Legacy|VCS|FileStatusColors|Unknown",
     "DiffviewStatusUnmerged": "Custom|Legacy|VCS|FileStatusColors|MergedWithConflicts",
     "DiffviewStatusUntracked": "Custom|Legacy|VCS|FileStatusColors|Unknown",
