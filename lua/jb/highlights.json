@@ -640,9 +640,13 @@
     "NeogitDiffAddHighlight": {
       "bg": "DiffMerge|ChangedLines|Inserted.bg"
     },
-    "NeogitDiffContext": "General|Text|DefaultText.bg",
+    "NeogitDiffContext": {
+      "bg": "General|Text|DefaultText.bg"
+    },
     "NeogitDiffContextCursor": "CursorLine",
-    "NeogitDiffContextHighlight": "General|Text|DefaultText.bg",
+    "NeogitDiffContextHighlight": {
+      "bg": "General|Text|DefaultText.bg"
+    },
     "NeogitDiffDelete": {
       "bg": "DiffMerge|ChangedLines|Deleted.bg"
     },
@@ -772,7 +776,9 @@
     "BlinkCmpDoc": "Pmenu",
     "BlinkCmpDocBorder": "BlinkCmpMenuBorder",
     "BlinkCmpDocSeparator": "DialogFloatBorderBetween",
-    "BlinkCmpLabel": "General|Text|DefaultText.fg",
+    "BlinkCmpLabel": {
+      "fg": "General|Text|DefaultText.fg"
+    },
     "BlinkCmpLabelDeprecated": {
       "fg": "General|Text|DefaultText.fg",
       "strikethrough": true
@@ -1159,7 +1165,9 @@
     "CopilotSuggestion": "LanguageDefaults|InlineHints|TextWithoutBackground"
   },
   "Plugin.hrsh7th/nvim-cmp": {
-    "CmpItemAbbr": "General|Text|DefaultText.fg",
+    "CmpItemAbbr": {
+      "fg": "General|Text|DefaultText.fg"
+    },
     "CmpItemAbbrDeprecated": {
       "fg": "General|Text|DefaultText.fg",
       "strikethrough": true
@@ -2240,13 +2248,27 @@
   },
   "Treesitter.HTML": {
     "@character.special.html": "HTML|EntityReference",
-    "@markup.heading": "General|Text|DefaultText.fg",
-    "@markup.heading.1": "General|Text|DefaultText.fg",
-    "@markup.heading.2": "General|Text|DefaultText.fg",
-    "@markup.heading.3": "General|Text|DefaultText.fg",
-    "@markup.heading.4": "General|Text|DefaultText.fg",
-    "@markup.heading.5": "General|Text|DefaultText.fg",
-    "@markup.heading.6": "General|Text|DefaultText.fg",
+    "@markup.heading": {
+      "fg": "General|Text|DefaultText.fg"
+    },
+    "@markup.heading.1": {
+      "fg": "General|Text|DefaultText.fg"
+    },
+    "@markup.heading.2": {
+      "fg": "General|Text|DefaultText.fg"
+    },
+    "@markup.heading.3": {
+      "fg": "General|Text|DefaultText.fg"
+    },
+    "@markup.heading.4": {
+      "fg": "General|Text|DefaultText.fg"
+    },
+    "@markup.heading.5": {
+      "fg": "General|Text|DefaultText.fg"
+    },
+    "@markup.heading.6": {
+      "fg": "General|Text|DefaultText.fg"
+    },
     "@string.html": "HTML|AttributeValue",
     "@tag.attribute.html": "HTML|AttributeName",
     "@tag.custom": "HTML|CustomTagName",
